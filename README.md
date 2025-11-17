@@ -52,3 +52,41 @@
   <!-- Typesetting -->
   <img src="https://cdn.simpleicons.org/latex/008080" alt="LaTeX" height="36">
 </div>
+
+## 📈 GitHub Stats
+
+<div align="center">
+
+<!-- Overall stats -->
+<img src="https://github-readme-stats.vercel.app/api?username=SanidhyaJohri&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&border_radius=12&theme=github_dark" height="170" alt="GitHub stats (dark)" />
+
+<!-- Streak -->
+<img src="https://streak-stats.demolab.com?user=SanidhyaJohri&theme=github-dark-blue&hide_border=true&border_radius=12&date_format=%5BY.%5Dn.j" height="170" alt="GitHub streak (dark blue)" />
+
+<!-- Top languages -->
+<img src="https://github-readme-stats.vercel.app/api/top-langs?username=SanidhyaJohri&layout=compact&langs_count=10&hide_border=true&border_radius=12&theme=github_dark" height="170" alt="Top languages (dark)" />
+
+</div>
+
+<sub>Note: Language card ≠ proficiency. It’s a snapshot of what’s in your public repos. 💡</sub>
+
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+  <a href="https://www.linkedin.com/in/sanidhya-s-johri-18912120b/" target="_blank" rel="noreferrer">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn - Sanidhya Johri" height="30" width="40" />
+  </a>
+  <a href="https://instagram.com/sand._.eyy" target="_blank" rel="noreferrer">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram - sand._.eyy" height="30" width="40" />
+  </a>
+  <a href="https://leetcode.com/u/SanidhyaJohri/" target="_blank" rel="noreferrer">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="LeetCode - SanidhyaJohri" height="30" width="40" />
+  </a>
+  <a href="https://github.com/SanidhyaJohri" target="_blank" rel="noreferrer">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="GitHub - SanidhyaJohri" height="30" width="40" />
+  </a>
+</p>
+
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=SanidhyaJohri&label=Profile%20views&color=0e75b6&style=flat" alt="SanidhyaJohri" />
+</p>
+
